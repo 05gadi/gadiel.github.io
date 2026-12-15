@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Survey Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1 id="title">Gaming Setup Survey</h1>
+    </header>
+
+    <main>
+        <p id="description">
+            Tell us about your gaming setup, your favorite equipment, and what you would like to upgrade.
+        </p>
+
+        <form id="survey-form">
+            <label id="name-label" for="name">Name:</label>
+            <input id="name" type="text" placeholder="Enter your name" required>
+
+            <br><br>
+
+            <label id="email-label" for="email">Email:</label>
+            <input id="email" type="email" placeholder="Enter your email" required>
+
+            <br><br>
+
+            <label id="number-label" for="number">Age:</label>
+            <input id="number" type="number" min="13" max="100" placeholder="Enter your age">
+
+            <br><br>
+
+            <label for="dropdown">What gaming platform do you use?</label>
+            <select id="dropdown">
+                <option value="pc">PC</option>
+                <option value="playstation">PlayStation</option>
+                <option value="xbox">Xbox</option>
+                <option value="nintendo">Nintendo Switch</option>
+            </select>
+
+            <br><br>
+
+            <p>What do you prefer gaming with?</p>
+
+            <label>
+                <input type="radio" name="controls" value="keyboard">
+                Keyboard and Mouse
+            </label>
+
+            <br>
+
+            <label>
+                <input type="radio" name="controls" value="controller">
+                Controller
+            </label>
+
+            <br><br>
+
+            <p>Which gaming accessories do you own?</p>
+
+            <label>
+                <input type="checkbox" value="headset">
+                Gaming Headset
+            </label>
+
+            <br>
+
+            <label>
+                <input type="checkbox" value="monitor">
+                Gaming Monitor
+            </label>
+
+            <br>
+
+            <label>
+                <input type="checkbox" value="keyboard">
+                RGB Keyboard
+            </label>
+
+            <br>
+
+            <label>
+                <input type="checkbox" value="microphone">
+                Microphone
+            </label>
+
+            <br><br>
+
+            <label for="comments">
+                What would you like to upgrade in your gaming setup?
+            </label>
+
+            <br>
+
+            <textarea id="comments" rows="4" cols="40" placeholder="Enter your comments here"></textarea>
+
+            <br><br>
+
+            <button id="submit" type="submit">Submit Survey</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>Gadiel | COSW 20 | Fall 2026</p>
+    </footer>
+
+</body>
+</html>
