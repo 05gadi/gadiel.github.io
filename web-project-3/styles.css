@@ -1,0 +1,95 @@
+tr[class="read"] {
+  background-image: linear-gradient(to right, #b7e4c7, #d8f3dc);
+}
+tr[class="to-read"] {
+  background-image: linear-gradient(to right, #fff3b0, #ffe066);
+}
+tr[class="in-progress"] {
+  background-image: linear-gradient(to right, #bde0fe, #a2d2ff);
+}
+span {
+  display: inline-block;
+}
+tr[class="to-read"] span[class="status"] {
+  border: 1px solid #b8860b;
+  background-image: linear-gradient(to right, #fff3b0, #ffe066);
+}
+tr[class="read"] span[class="status"] {
+  border: 1px solid #40916c;
+  background-image: linear-gradient(to right, #95d5b2, #d8f3dc);
+}
+tr[class="in-progress"] span[class="status"] {
+  border: 1px solid #4682b4;
+  background-image: linear-gradient(to right, #bde0fe, #a2d2ff);
+}
+span[class="status"] {
+  height: 30px;
+  width: 100px;
+  padding: 5px;
+}
+
+span[class^="rate"] {
+  padding: 5px;
+  white-space: nowrap;
+}
+span[class^="rate"] > span {
+  border: 1px solid #555;
+  border-radius: 50%;
+  margin: 2px;
+  height: 15px;
+  width: 15px;
+  background-color: white;
+}
+span[class~="one"] > span:first-child {
+  background-image: linear-gradient(to right, #ffd166, #ffb703);
+}
+span[class~="two"] > span:nth-child(-n+2) {
+  background-image: linear-gradient(to right, #ffd166, #ffb703);
+}
+span[class~="three"] > span {
+  background-image: linear-gradient(to right, #ffd166, #ffb703);
+}
+span[class~="three"] > span {
+  background-image: linear-gradient(to right, #ffd166, #ffb703);
+}
+body {
+  background-color: #f4f4f4;
+  color: #222;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #263859;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+}
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+footer {
+  text-align: center;
+  margin-top: 25px;
+}
+table {
+  width: 100%;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+section {
+  margin-bottom: 20px;
+}
+td:last-child {
+  text-align: center;
+}
