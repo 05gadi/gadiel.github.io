@@ -59,3 +59,11 @@ a:focus {
         padding: 20px;
     }
 }
+nav a {
+    color: white;
+    margin: 5px;
+}
+
+nav a:hover {
+    color: lightblue;
+}
