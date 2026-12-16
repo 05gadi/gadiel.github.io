@@ -31,3 +31,31 @@ footer {
     text-align: center;
     padding: 15px;
 }
+#projects {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+a {
+    color: #14213d;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #2563eb;
+}
+
+a:focus {
+    outline: 2px solid #2563eb;
+}
+
+@media (max-width: 600px) {
+    main {
+        padding: 10px;
+    }
+
+    header {
+        padding: 20px;
+    }
+}
