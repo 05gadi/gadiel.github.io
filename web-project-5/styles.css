@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto&family=Open+Sans&display=swap');
+
+:root {
+  --main-color: #222222;
+  --background-color: #f4f4f4;
+  --text-color: #333333;
+}
+#header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: white;
+}
+
+#nav-bar {
+  position: fixed;
+  top: 0;
+  right: 0;
+}
+@media (max-width: 600px) {
+  #header {
+    text-align: center;
+  }
+
+  #nav-bar {
+    width: 100%;
+  }
+}
+#nav-bar {
+  display: flex;
+  gap: 20px;
+}
+body {
+  margin: 0;
+  padding-top: 160px;
+}
+
+section {
+  padding: 20px;
+  scroll-margin-top: 160px;
+}
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.features p {
+  background-color: lightgray;
+  padding: 20px;
+  border-radius: 8px;
+}
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+h1, h2, h3 {
+  font-family: 'Roboto', sans-serif;
+}
+
+footer {
+  background-color: var(--main-color);
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.product h3 {
+  color: var(--main-color);
+}
+
+#signup {
+  text-align: center;
+}
+
+#email {
+  padding: 10px;
+}
+
+#submit {
+  background-color: var(--main-color);
+  color: white;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
