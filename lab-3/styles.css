@@ -1,0 +1,191 @@
+@charset "UTF-8";
+/* Lab 5: Pause Menu (starter) */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #f5f3ec;
+  background-color: #0f0f1a;
+}
+h1, h2, .game {
+  font-family: "Press Start 2P", monospace;
+  font-weight: 400;
+}
+.screen { max-width: 960px; margin: 0 auto; padding: 32px 24px; }
+.pause-header { text-align: center; margin-bottom: 32px; }
+.game { margin: 0 0 12px; font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: #f2e394; }
+h1 { margin: 0; font-size: 2.5rem; }
+h2 { margin: 0 0 16px; font-size: 1rem; line-height: 1.4; color: #f2e394; }
+
+/* Task 1: the pause screen layout */
+.pause-body {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.menu {
+  flex: 1 1 220px;
+}
+
+main {
+  flex: 3 1 420px;
+}
+.menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.panel {
+  background-color: #171725;
+  border: 1px solid #333344;
+  border-radius: 8px;
+  padding: 16px;
+}
+/* Task 2: menu states (hover, focus-visible, active) */
+.menu a {
+  display: block;
+  padding: 10px 12px;
+  border: 1px solid #333344;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+.menu a:hover,
+.menu a:focus-visible {
+  background-color: #2a2a40;
+}
+.menu a:focus-visible {
+  outline: 2px solid #f2e394;
+  outline-offset: 2px;
+}
+.menu a:active {
+  background-color: #1f1f30;
+}
+/* Task 3: the cursor arrow (::before) */
+.menu a {
+  position: relative;
+}
+
+.menu a::before {
+  content: "▶";
+  position: absolute;
+  left: 4px;
+  opacity: 0;
+}
+.menu a:hover::before,
+.menu a:focus-visible::before {
+  opacity: 1;
+}
+/* Task 4: the selected item (attribute selector) */
+.menu a[aria-current="true"] {
+  border-color: #f2e394;
+}
+
+.menu a[aria-current="true"]::before {
+  opacity: 1;
+}
+/* Task 5: the panel you jumped to (:target) */
+.panel:target {
+  border-color: #f2e394;
+  box-shadow: 0 0 12px #f2e394;
+}
+.panel:target h2::before {
+  content: "▶ ";
+}
+/* Task 6: selecting by position */
+.inventory tbody tr:nth-child(even) {
+  background-color: #222238;
+}
+.inventory td:first-child {
+  font-weight: bold;
+}
+.checkpoints li:nth-child(-n+2) {
+  color: lightgreen;
+}
+.checkpoints li:nth-child(-n+2)::after {
+  content: " ✓";
+}
+.checkpoints li:nth-child(3) {
+  border: 1px solid #f2e394;
+}
+.checkpoints li:nth-child(3)::after {
+  content: " ◀ you";
+}
+.checkpoints li:last-child {
+  border: 1px dashed #f2e394;
+}
+/* Task 7: settings toggles (:checked, :disabled, ::before, ::after) */
+.toggle input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+.toggle label::before {
+  content: "";
+  display: inline-block;
+  width: 40px;
+  height: 20px;
+  background-color: #555;
+  border-radius: 20px;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+.toggle label::after {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  background-color: white;
+  border-radius: 50%;
+  left: 3px;
+  top: 3px;
+}
+.toggle label {
+  position: relative;
+}
+.toggle input:checked + label::before {
+  background-color: #8a2be2;
+}
+.toggle input:checked + label::after {
+  left: 23px;
+}
+.toggle input:disabled + label {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.toggle input:focus-visible + label::before {
+  outline: 2px solid #f2e394;
+  outline-offset: 2px;
+}
+#tag:focus {
+  border-color: #f2e394;
+}
+
+#tag:user-invalid {
+  border-color: red;
+}
+
+/* Task 8: link states in LoVe HAte order */
+footer a:link {
+  color: #66ccff;
+}
+
+footer a:visited {
+  color: #b388ff;
+}
+
+footer a:hover {
+  color: #f2e394;
+  text-decoration: underline;
+}
+
+footer a:active {
+  color: #ffffff;
+}

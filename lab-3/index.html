@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Paused | Neon Drift</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div class="screen">
+            <header class="pause-header">
+                <p class="game">Dead Zone</p>
+                <h1>Paused</h1>
+            </header>
+            <div class="pause-body">
+                <nav class="menu" aria-label="Pause menu">
+                    <ul>
+<li><a href="#resume" aria-current="true">Continue</a></li>
+<li><a href="#inventory">Backpack</a></li>
+<li><a href="#map">Safe Zones</a></li>
+<li><a href="#settings">Settings</a></li>
+<li><a href="#quit">Exit Game</a></li>
+                    </ul>
+                </nav>
+                <main>
+                    <section id="resume" class="panel">
+                        <h2>Continue</h2>
+                        <p>Day 7. You made it to the safe house before dark. Your health is at 62% and you have three med kits left.</p>
+                      </section>
+                    <section id="inventory" class="panel">
+                        <h2>Backpack</h2>
+                        <table class="inventory">
+                            <thead><tr><th scope="col">Item</th><th scope="col">Qty</th><th scope="col">Effect</th></tr></thead>
+                            <tbody>
+                                <tr><td>Med kit</td><td>3</td><td>Restores health</td></tr>
+<tr><td>Ammo box</td><td>1</td><td>Refills your ammo</td></tr>
+<tr><td>Bandage</td><td>2</td><td>Stops bleeding</td></tr>
+<tr><td>Flashlight</td><td>1</td><td>Lights up dark areas</td></tr>
+<tr><td>Energy bar</td><td>2</td><td>Restores stamina</td></tr>
+                            </tbody>
+                        </table>
+                    </section>
+                    <section id="map" class="panel">
+                        <h2>Safe Zones</h2>
+                        <ol class="checkpoints">
+                            <li>Police Station</li>
+<li>Hospital</li>
+<li>Gas Station</li>
+<li>Abandoned Mall</li>
+<li>Safe House</li>
+                        </ol>
+                        <p>Two safe zones cleared. The Gas Station has supplies, but watch out for infected nearby.</p>
+                    </section>
+                    <section id="settings" class="panel">
+                        <h2>Settings</h2>
+                        <form class="settings">
+                            <div class="toggle"><input type="checkbox" id="music" checked><label for="music">Game Music</label></div>
+                            <div class="toggle"><input type="checkbox" id="vibration"><label for="vibration">Controller Vibration</label></div>
+                            <div class="toggle"><input type="checkbox" id="subtitles" checked><label for="subtitles">Subtitles Hints</label></div>
+                            <div class="toggle"><input type="checkbox" id="hardcore" disabled><label for="hardcore">Nightmare Mode (finish the story to unlock)</label></div>
+                            <div class="field">
+                                <label for="tag">Driver tag</label>
+                                <input type="text" id="tag" required minlength="3" maxlength="12" placeholder="3–12 characters">
+                                <p class="hint">Shown above your car in multiplayer.</p>
+                            </div>
+                        </form>
+                    </section>
+                    <section id="quit" class="panel">
+                        <h2>Exit Game</h2>
+                        <p>Your progress is saved. Return to the Dead Zone title screen?</p>
+                        <div class="actions">
+                            <a href="#resume" class="btn">Keep racing</a>
+                            <button type="button" class="btn" disabled>Save and quit (not available mid-race)</button>
+                        </div>
+                    </section>
+                </main>
+            </div>
+            <footer class="pause-footer">
+                <p>Stuck? Read the <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes">Survival Guide</a>.</p>
+            </footer>
+        </div>
+    </body>
+</html>
