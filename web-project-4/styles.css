@@ -1,0 +1,75 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans&family=Roboto&display=swap");
+:root {
+  --main-color: #2563eb;
+  --background-color: #f4f4f4;
+  --text-color: #222222;
+}
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: "Open Sans", sans-serif;
+  display: grid;
+  grid-template-columns: 220px 1fr;
+}
+header {
+  font-family: "Roboto", sans-serif;
+}
+.main-section header {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--main-color);
+  margin-bottom: 10px;
+}
+.main-section {
+  margin-bottom: 30px;
+  padding: 15px;
+}
+#navbar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 200px;
+  padding: 10px;
+}
+.nav-link {
+  display: block;
+  padding: 10px;
+  color: var(--main-color);
+  text-decoration: none;
+}
+.nav-link:hover {
+  background-color: #dddddd;
+}
+footer {
+  grid-column: 1;
+}
+#main-doc {
+  grid-column: 2;
+  padding: 20px;
+}
+#main-doc img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+footer {
+  grid-column: 2;
+  text-align: center;
+  padding: 15px;
+  background-color: #dddddd;
+}
+@media (max-width: 600px) {
+  body {
+    grid-template-columns: 1fr;
+  }
+
+  #navbar {
+    position: static;
+    width: auto;
+  }
+
+  #main-doc {
+    grid-column: 1;
+    padding: 10px;
+  }
+}
